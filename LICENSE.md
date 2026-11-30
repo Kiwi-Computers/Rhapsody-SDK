@@ -89,7 +89,7 @@ Kiwi Computer is not obligated to provide any maintenance, technical support, bu
 
 ### 18. Creator & Founder Attribution
 
-Kiwi Computer was established through the collaborative efforts of Nealuv Tripathi, Rishi Marri, and Abhinav Swaminathan Deepak. While this Agreement governs the Software distributed by Kiwi Computer, nothing herein shall diminish recognition of its founders.
+Kiwi Computer was established through the collaborative efforts of Nealuv Tripathi, Rishi Marri, Vedant Bhalerao, and Aakash Raina. While this Agreement governs the Software distributed by Kiwi Computer, nothing herein shall diminish recognition of its founders.
 
 ### 19. Severability
 
